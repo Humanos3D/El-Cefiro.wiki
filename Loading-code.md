@@ -8,10 +8,8 @@ These are the main components needed to make the device, many other components c
 -----|---
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Servo.jpg) |  MG-996R Servo Motor.
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Battery.jpg) | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
-![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-EMG.jpg) |  OY Motion EMG Sensor
 <img src =  "https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/Arduino-nano.jpg" width = "100"> | Arduino Nano
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg) | Misc Electronics. If you are a hobbyist in electronics you many have 
-![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-BatteryCharger.jpg) | Battery Charger
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg) | 40-50 kg Strength Braided Dyneema Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
 
 # Required Tools
@@ -28,7 +26,7 @@ These are the main components needed to make the device, many other components c
 ![alt][gluegun] | Hot glue gun for securing electronics. 
 ![alt][cutter] | Wire cutters
 ![alt][tape] | Tape, this is used to mark various components and will be useful.
-![alt][shaving] | Shaving Kit. If the recipient has a lot of body hair small areas of their arms will need to be shaved for the EMG's to work most effectively. 
+
 
 [sandpaper]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Sandpaper.jpg
 [superglue]:https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Tool-Superglue.jpg
