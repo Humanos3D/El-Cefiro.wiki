@@ -1,0 +1,1 @@
+Here's a list of all the electronics and materiales needed for building El Céfiro
