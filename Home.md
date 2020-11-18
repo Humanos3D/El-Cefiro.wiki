@@ -2,9 +2,9 @@ Welcome to the El Cefiro wiki!
 
 "El Céfiro" is an electronic assitive device made specifically for one of our recipients in 2020. The mechanical design was made by David Through, and the electronics and coding were made by Mauricio Cano. On the following menu, the specifications of the device can be found.
 
-   1. [CAD Design](https://github.com/Humanos3D/El-Cefiro/wiki/CAD-Design)
-   2. [Parts List](https://github.com/Humanos3D/El-Cefiro/wiki/Parts-list)
-   3. [Loading code](https://github.com/Humanos3D/El-Cefiro/wiki/Loading-code)
+   1. [Parts List](https://github.com/Humanos3D/El-Cefiro/wiki/Parts-list)
+   2. [Loading code](https://github.com/Humanos3D/El-Cefiro/wiki/Loading-code)
+   3. [CAD Design](https://github.com/Humanos3D/El-Cefiro/wiki/CAD-Design)
 
 
 >This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
