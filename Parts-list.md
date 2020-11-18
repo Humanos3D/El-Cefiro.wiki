@@ -6,10 +6,12 @@ These are the main components needed to make the device, many other components c
 
  Picture | Description
 -----|---
-![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Servo.jpg) |  MG-996R Servo Motor.
-![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Battery.jpg) | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
-<img src =  "https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/Arduino-nano.jpg" width = "100"> | Arduino Nano
+<img src= "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/511-1000_1000.jpg" width = "150"> |  MG92B Servo Motor.
+![](https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/descarga.jpg) | A LiPo 3.7 V/ 1500 mAh battery 
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Arduino%20Beetle.jpg" width = "170"> | Arduino Beetle
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/SEN-TTP223_1.jpg" width = "170"> | A TTP223 touch button
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg) | Misc Electronics. If you are a hobbyist in electronics you many have 
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Ultrafuse-PLA-Green-160219008535.png" width = "170"> | PLA and TPU filament
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg) | 40-50 kg Strength Braided Dyneema Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
 
 # Required Tools
