@@ -24,4 +24,9 @@ The complete electronic circuit for "El Céfiro" is shown in the image below. Th
 
 <p align="center">
 <img src="https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/schematic.jpg" width=500>
-</p<
+</p>
+
+
+### Circuit Fabrication Tips
+- Visually inspect each soldered joint for compliance with schematic, size, appearance, shorts, and residual damage to components/PCB; cooled solder joints will appear dull and globular, indicating questionable continuity across the connection; long applications of heat to the PCB, integrated circuits, and other components can lead to circuit failure/shorting and potential fire hazard
+- Use a multi-meter to test connections (by measuring the resistance across contacts) after creating each new soldering joint; this will slow down your fabrication process, but likely save future worry during test/debugging; identified discontinuities can be addressed immediately rather having to reverse engineer in the case of future malfunction
