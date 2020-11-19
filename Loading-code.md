@@ -4,9 +4,9 @@ While designing this device, two operation modes were thought. The first one con
 
 We left both options here in case you want to try which one fits better.
 
-### Option 1 [here](https://github.com/Humanos3D/El-Cefiro/blob/main/CefiroCode.ino).
+#### Option 1 [here](https://github.com/Humanos3D/El-Cefiro/blob/main/CefiroCode.ino).
 
-### Option 2 [here](https://github.com/Humanos3D/El-Cefiro/blob/main/CefiroCodeV2.ino).
+#### Option 2 [here](https://github.com/Humanos3D/El-Cefiro/blob/main/CefiroCodeV2.ino).
 
 ## Electronic schematic 
 
