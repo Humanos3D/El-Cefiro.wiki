@@ -23,7 +23,7 @@ If you do not feel confident there are a lot of guides online for good soldering
 The complete electronic circuit for "El Céfiro" is shown in the image below. The components referred to may be seen [here](https://github.com/Humanos3D/El-Cefiro/wiki/Parts-list).
 
 <div align="center">
-<img src="" width=500>
+<img src="https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/schematic.PNG" width=500>
 </div>
 
 
